@@ -1,0 +1,17 @@
+{
+  "name": "knowledge-base-system",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Internal Knowledge Base Management System (FSD-21)",
+  "scripts": {
+    "setup": "npm install && npm --prefix backend install && npm --prefix frontend install && node scripts/setup-env.js",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start:backend": "npm --prefix backend start",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
