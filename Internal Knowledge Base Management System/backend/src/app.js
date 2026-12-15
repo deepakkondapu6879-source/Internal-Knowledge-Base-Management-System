@@ -28,6 +28,15 @@ app.use(
 app.use(express.json({ limit: '1mb' }));
 if (process.env.NODE_ENV !== 'test') app.use(morgan('dev'));
 
+// Friendly message at the root address
+app.get('/', (_req, res) => {
+  res.json({
+    name: 'Internal Knowledge Base API',
+    status: 'running',
+    health: '/api/health',
+  });
+});
+
 // Public health check (the ONLY unauthenticated route besides register/login).
 app.get('/api/health', async (_req, res) => {
   try {
