@@ -4,8 +4,8 @@ A full-stack app where **contributors write knowledge articles** and **admins ap
 An article is **never visible to other users until an admin approves it** – this rule is enforced on the
 server (database queries + role checks), not just in the UI.
 
-- **Live frontend:** `<paste your Vercel/Netlify URL here>`
-- **Live backend:** `<paste your Render URL here>/api/health`
+- **Live frontend:** `<https://internal-knowledge-base-management.vercel.app>'
+- **Live backend:** `<https://internal-knowledge-base-management-system.onrender.com>'
 
 ---
 
